@@ -1,0 +1,12 @@
+:root { --zemin: #F4EBDD; --metin: #4E3420; --ikincil: #6E5038; --vurgu: #8A5A35; --kart: #FBF6EE; }
+@media (prefers-color-scheme: dark) { :root { --zemin: #2A2019; --metin: #F1E6D3; --ikincil: #D7C2A6; --vurgu: #E2C49C; --kart: #352920; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--zemin); color: var(--metin); font: 17px/1.6 -apple-system, system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p, li { color: var(--metin); }
+.kucuk { color: var(--ikincil); font-size: 15px; }
+.kart { background: var(--kart); border-radius: 16px; padding: 16px 20px; margin: 16px 0; }
+a { color: var(--vurgu); }
+nav { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 24px; font-size: 15px; }
